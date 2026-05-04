@@ -1,0 +1,123 @@
+{
+    "Items": [
+        {
+            "model": {
+                "S": "google/gemma-3-27b-it"
+            },
+            "date": {
+                "S": "2018-01-31"
+            },
+            "anomaly_flag": {
+                "S": "ANOMALY_LOW"
+            },
+            "sentiment": {
+                "S": "NEGATIVE"
+            },
+            "overstock_risk": {
+                "S": "OVERSTOCK_RISK"
+            },
+            "timestamp": {
+                "S": "2026-04-15 21:44:19 UTC"
+            },
+            "query_id": {
+                "S": "eed0f177-a330-4f5f-8423-88a0b07f13e8"
+            },
+            "prompt_coverage_score": {
+                "S": "1.0"
+            },
+            "latency_seconds": {
+                "S": "19.84"
+            }
+        },
+        {
+            "model": {
+                "S": "google/gemma-3-27b-it"
+            },
+            "date": {
+                "S": "2018-01-31"
+            },
+            "anomaly_flag": {
+                "S": "ANOMALY_LOW"
+            },
+            "sentiment": {
+                "S": "NEGATIVE"
+            },
+            "overstock_risk": {
+                "S": "OVERSTOCK_RISK"
+            },
+            "timestamp": {
+                "S": "2026-04-15 19:47:36 UTC"
+            },
+            "query_id": {
+                "S": "8be9dd42-d958-4789-b700-1b4ac299c267"
+            },
+            "prompt_coverage_score": {
+                "S": "1.0"
+            },
+            "latency_seconds": {
+                "S": "21.77"
+            }
+        },
+        {
+            "model": {
+                "S": "google/gemma-3-27b-it"
+            },
+            "date": {
+                "S": "2018-01-31"
+            },
+            "anomaly_flag": {
+                "S": "ANOMALY_LOW"
+            },
+            "sentiment": {
+                "S": "NEGATIVE"
+            },
+            "overstock_risk": {
+                "S": "OVERSTOCK_RISK"
+            },
+            "timestamp": {
+                "S": "2026-04-15 21:44:41 UTC"
+            },
+            "query_id": {
+                "S": "8646860e-5a07-4def-8c48-cc5fb518679e"
+            },
+            "prompt_coverage_score": {
+                "S": "1.0"
+            },
+            "latency_seconds": {
+                "S": "20.17"
+            }
+        },
+        {
+            "model": {
+                "S": "google/gemma-3-27b-it"
+            },
+            "date": {
+                "S": "2018-01-31"
+            },
+            "anomaly_flag": {
+                "S": "ANOMALY_LOW"
+            },
+            "sentiment": {
+                "S": "NEGATIVE"
+            },
+            "overstock_risk": {
+                "S": "OVERSTOCK_RISK"
+            },
+            "timestamp": {
+                "S": "2026-04-15 21:43:57 UTC"
+            },
+            "query_id": {
+                "S": "76722725-1e1e-4ecc-b949-a1b1b39e3c64"
+            },
+            "prompt_coverage_score": {
+                "S": "1.0"
+            },
+            "latency_seconds": {
+                "S": "20.77"
+            }
+        }
+    ],
+    "Count": 4,
+    "ScannedCount": 4,
+    "ConsumedCapacity": null
+}
